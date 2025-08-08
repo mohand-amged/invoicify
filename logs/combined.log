@@ -1,0 +1,6 @@
+2025-08-08 10:31:01 [32minfo[39m: Server running in test mode on port 3000
+2025-08-08 10:31:06 [31merror[39m: Failed to connect to MongoDB:
+2025-08-08 10:33:01 [32minfo[39m: Server running in test mode on port 3000
+2025-08-08 10:33:06 [31merror[39m: Failed to connect to MongoDB:
+2025-08-08 11:31:35 [32minfo[39m: Server running in undefined mode on port 5000
+2025-08-08 11:31:36 [32minfo[39m: MongoDB connected successfully

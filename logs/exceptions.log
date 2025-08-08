@@ -1,0 +1,15 @@
+2025-08-08 09:55:54 [31merror[39m: D:\SaaS\invoicify\backend\node_modules\router\lib\route.js:228
+        throw new TypeError('argument handler must be a function')
+        ^
+
+TypeError: argument handler must be a function
+    at Route.<computed> [as post] (D:\SaaS\invoicify\backend\node_modules\router\lib\route.js:228:15)
+    at Router.<computed> [as post] (D:\SaaS\invoicify\backend\node_modules\router\index.js:448:19)
+    at Object.<anonymous> (D:\SaaS\invoicify\backend\routes\user.routes.js:8:8)
+    at Module._compile (node:internal/modules/cjs/loader:1562:14)
+    at Object..js (node:internal/modules/cjs/loader:1699:10)
+    at Module.load (node:internal/modules/cjs/loader:1313:32)
+    at Function._load (node:internal/modules/cjs/loader:1123:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:217:24)
+    at Module.require (node:internal/modules/cjs/loader:1335:12)
